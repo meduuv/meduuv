@@ -18,7 +18,7 @@
 
 ## ABOUT
 
-I am an independent **AI professional and developer** focused on turning ideas into practical, working systems.
+I am an **AI professional and developer** focused on turning ideas into practical, working systems.
 
 My work sits across **artificial intelligence, automation, cybersecurity, developer tooling and infrastructure**. My public portfolio contains focused utilities and experiments, while larger systems are developed privately.
 
@@ -232,14 +232,17 @@ Visualization        Interactive browser experiences
 <div align="center">
 
 ### LANGUAGES
-<img src="https://skillicons.dev/icons?i=python,js,html,css,bash,powershell&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,js,nodejs,html,css,bash,powershell&theme=dark" />
+
+### PLATFORMS & TOOLS
+<img src="https://skillicons.dev/icons?i=kali,git,github&theme=dark" />
 
 ### AI TOOLS
 `CHATGPT` · `CLAUDE` · `CLAUDE CODE` · `GEMINI` · `OTHER MODELS` · `LOCAL AI`
 
 <br/><br/>
 
-`PYTHON` · `JAVASCRIPT` · `HTML` · `CSS` · `BASH` · `POWERSHELL`
+`PYTHON` · `JAVASCRIPT` · `NODE.JS` · `HTML` · `CSS` · `BASH` · `POWERSHELL` · `KALI LINUX`
 
 </div>
 
