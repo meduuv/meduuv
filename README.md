@@ -1,169 +1,179 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" />
+<img src="./assets/header.svg" width="100%" alt="Medu — independent developer" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=900&color=A9BFFF&center=true&vCenter=true&width=850&lines=BUILDING+SYSTEMS%2C+NOT+JUST+DEMOS;AI+%2F+DESKTOP+AUTOMATION+%2F+CYBERSECURITY;FROM+AVREN+TO+CLARIO%3A+ITERATE+AND+BUILD" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3400&pause=1100&color=A9BFFF&center=true&vCenter=true&width=780&lines=I+BUILD+THINGS+THAT+MAKE+COMPUTERS+MORE+USEFUL;SOFTWARE+%C2%B7+AUTOMATION+%C2%B7+SECURITY;IDEAS+INTO+SYSTEMS.+SYSTEMS+INTO+REALITY." alt="Animated introduction" />
 
-<a href="https://guns.lol/meduu"><img src="https://img.shields.io/badge/WEBSITE-guns.lol%2Fmeduu-080b14?style=for-the-badge&labelColor=080b14&color=607dce" /></a>
-<a href="https://github.com/meduuv?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-GITHUB-080b14?style=for-the-badge&logo=github&logoColor=white&color=657fca" /></a>
-<a href="https://discord.com/users/1499746728251887650"><img src="https://img.shields.io/badge/DISCORD-CONNECT-080b14?style=for-the-badge&logo=discord&logoColor=white&color=7564bd" /></a>
+<br/>
+
+<a href="https://guns.lol/meduu"><img src="https://img.shields.io/badge/WEBSITE-080b14?style=for-the-badge&logo=firefox&logoColor=a9bfff" /></a>
+<a href="https://github.com/meduuv?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-080b14?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://discord.com/users/1499746728251887650"><img src="https://img.shields.io/badge/DISCORD-080b14?style=for-the-badge&logo=discord&logoColor=a9bfff" /></a>
 
 </div>
 
-<img src="./assets/orbit.svg" width="100%" />
+<img src="./assets/orbit.svg" width="100%" alt="" />
 
-## About
+## MEDU
 
-I'm **Medu** (`@meduuv`), an independent developer building software across AI, desktop automation, cybersecurity, bots, and developer tooling.
+Independent developer. I design and build software across automation, AI systems, cybersecurity, bots, and developer tools.
 
-I work on systems that connect models, tools, interfaces, local processes, and infrastructure. Some projects are public utilities; others are larger products under active development.
+My work moves between small, focused utilities and ambitious products. I care about how things work beneath the interface: the architecture, the edge cases, the speed, and the details that make a tool worth using.
 
-```yaml
-name: Medu
-handle: meduuv
-focus:
-  - AI agents and model tooling
-  - Desktop and browser automation
-  - Cybersecurity and networking
-  - Developer tools and infrastructure
-```
+<div align="center">
 
-## Project systems
+| BUILD | EXPLORE | REFINE |
+|:---:|:---:|:---:|
+| Products & tools | Systems & infrastructure | Performance & reliability |
+
+</div>
+
+## Selected work
+
+A collection of independent projects, each with its own purpose and direction.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Clario
-**Desktop automation · Current development**
+### CLARIO
 
-A Windows-focused automation agent exploring computer interaction, browser control, reusable workflows, command routing, and persistent memory.
+**Desktop automation**
+
+A Windows desktop agent built around natural interaction with the computer. Focus areas include interface control, reusable workflows, command routing, and persistent context.
+
+<sub>IN DEVELOPMENT</sub>
 
 </td>
 <td width="50%" valign="top">
 
 ### AVREN
-**Personal assistant · Project origin**
 
-The original personal AI and desktop-assistant project. AVREN was the starting point for a continuing line of experiments in computer control, tools, and workflow automation.
+**Personal assistant**
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+My first personal-assistant project: an exploration of computer interaction, voice, tools, and bringing a capable assistant closer to the desktop.
 
-### Bield
-**Social platform · Private**
-
-A social platform with custom profiles, themes, achievements, referrals, leaderboards, and interactive experiences.
-
-</td>
-<td width="50%" valign="top">
-
-### Reframes
-**Interview platform · Private**
-
-An AI interview practice platform with role-based interviews, resume analysis, and structured feedback.
+<sub>STANDALONE PROJECT</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Apeiron
-**Discord platform · Active development**
+### BIELD
 
-A Discord bot focused on moderation, security, utility, automation, and server experiences.
+**Social platform**
+
+A social experience built around identity and participation: expressive profiles, themes, achievements, referrals, leaderboards, and interactive features.
+
+<sub>PRODUCT DEVELOPMENT</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### NIX
-**Assistant iteration · Earlier generation**
+### REFRAMES
 
-An intermediate iteration in the AVREN assistant lineage, exploring a more capable personal automation system before the current Clario direction.
+**Interview practice**
+
+An interview platform centered on realistic role-based practice, resume analysis, and feedback designed to help people prepare with purpose.
+
+<sub>PRODUCT DEVELOPMENT</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### APEIRON
+
+**Discord utility bot**
+
+A multi-purpose Discord bot focused on server utility, moderation, security, and dependable everyday tools.
+
+<sub>ACTIVE DEVELOPMENT</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### MORPHY
+
+**Computer interaction research**
+
+An experimental desktop-control project exploring visual understanding, interface interaction, and multimodal computer workflows.
+
+<sub>EXPERIMENTAL</sub>
 
 </td>
 </tr>
 </table>
 
-<div align="center">
+<img src="./assets/orbit.svg" width="100%" alt="" />
 
-`AVREN` → `NIX` → `CLARIO`
+## What I work with
 
-<sub>One long-running idea, multiple generations of implementation.</sub>
-
-</div>
-
-> Some projects are private or still evolving. Their descriptions are intentionally high-level; private source code is not included here.
-
-<img src="./assets/orbit.svg" width="100%" />
-
-## Areas of work
-
-| Field | Focus |
+| Discipline | Work |
 |---|---|
-| AI systems | Agents, model integrations, multimodal workflows, evaluation |
-| Automation | Desktop control, browser workflows, bots, task orchestration |
-| Cybersecurity | Defensive tooling, auditing, monitoring, network utilities |
-| Developer tools | Python utilities, CLI applications, debugging and inspection |
-| Infrastructure | Deployment, server operations, integrations and reliability |
+| Automation | Desktop control, browser workflows, task orchestration, reusable actions |
+| AI systems | Model integration, multimodal workflows, agents, tool use, memory |
+| Cybersecurity | Defensive utilities, network inspection, process and system tooling |
+| Software | Applications, APIs, bots, command-line tools, developer utilities |
+| Infrastructure | Deployment, integrations, server operations, reliability |
 
-## Open-source work
+## Open-source
 
-A selection of public tools and experiments:
+Selected repositories and public experiments.
 
-- [PacketLens](https://github.com/meduuv/packetlens) · Network inspection
-- [WebScope](https://github.com/meduuv/webscope) · Web tooling
-- [ProcGuard](https://github.com/meduuv/procguard) · Process utilities
-- [HashVault](https://github.com/meduuv/hashvault) · Hashing utilities
-- [LogForge](https://github.com/meduuv/logforge) · Log tooling
-- [DevVault](https://github.com/meduuv/devvault) · Developer utilities
-- [Apeiron](https://github.com/meduuv/apeiron) · Discord bot
+- [PacketLens](https://github.com/meduuv/packetlens) — Network inspection
+- [WebScope](https://github.com/meduuv/webscope) — Web tooling
+- [ProcGuard](https://github.com/meduuv/procguard) — Process utilities
+- [HashVault](https://github.com/meduuv/hashvault) — Hashing utilities
+- [LogForge](https://github.com/meduuv/logforge) — Log tooling
+- [DevVault](https://github.com/meduuv/devvault) — Developer utilities
+- [Apeiron](https://github.com/meduuv/apeiron) — Discord bot
 
-[Explore all repositories →](https://github.com/meduuv?tab=repositories)
+[Browse all repositories →](https://github.com/meduuv?tab=repositories)
 
-## Tools & technologies
+## Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,html,css,bash,powershell,git,github,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,nodejs,html,css,bash,powershell,git,github,linux&theme=dark" alt="Technology stack" />
 
 <br/><br/>
 
-`Gemini` · `Claude` · `OpenAI` · `Groq` · `Local models` · `MCP`
+<code>Gemini</code> &nbsp; <code>Claude</code> &nbsp; <code>OpenAI</code> &nbsp; <code>Groq</code> &nbsp; <code>Local models</code> &nbsp; <code>MCP</code>
 
 </div>
 
-<img src="./assets/orbit.svg" width="100%" />
+<img src="./assets/orbit.svg" width="100%" alt="" />
 
-## GitHub activity
+## GitHub
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=meduuv&show_icons=true&hide_border=true&bg_color=050812&title_color=a9bfff&icon_color=879dff&text_color=cbd5ee" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=meduuv&layout=compact&hide_border=true&bg_color=050812&title_color=a9bfff&text_color=cbd5ee&langs_count=6" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api?username=meduuv&show_icons=true&hide_border=true&bg_color=050812&title_color=a9bfff&icon_color=879dff&text_color=cbd5ee" width="49%" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=meduuv&layout=compact&hide_border=true&bg_color=050812&title_color=a9bfff&text_color=cbd5ee&langs_count=6" width="49%" alt="Most used languages" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=meduuv&bg_color=050812&color=a9bfff&line=718be0&point=ffffff&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=meduuv&bg_color=050812&color=a9bfff&line=718be0&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
 
 </div>
 
-## Connect
+## Find me
 
 <div align="center">
 
-[GitHub](https://github.com/meduuv) · [Website](https://guns.lol/meduu) · [Discord](https://discord.com/users/1499746728251887650)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=meduuv&style=flat-square&color=657fca&label=PROFILE+VIEWS" />
+[GitHub](https://github.com/meduuv) &nbsp; · &nbsp; [Website](https://guns.lol/meduu) &nbsp; · &nbsp; [Discord](https://discord.com/users/1499746728251887650)
 
 <br/><br/>
 
-**BUILD · AUTOMATE · EXPLORE**
+<img src="https://komarev.com/ghpvc/?username=meduuv&style=flat-square&color=657fca&label=PROFILE+VIEWS" alt="Profile views" />
+
+<br/><br/>
+
+<sub>BUILT WITH CURIOSITY. IMPROVED THROUGH ITERATION.</sub>
 
 </div>
